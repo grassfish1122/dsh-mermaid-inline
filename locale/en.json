@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "title": "Mermaid diagrams",
+    "description": "Render mermaid and mmd blocks offline in chat. Click a diagram to zoom and pan, switch to source, copy the image or export SVG and PNG."
+  },
+  "ui": {
+    "diagram": "Diagram", "code": "Source", "alt": "Mermaid diagram", "preview": "Expand preview",
+    "copy": "Copy image", "svg": "Export SVG", "png": "Export PNG", "copied": "Image copied",
+    "copyFailed": "Could not copy. Allow clipboard access or export PNG.", "exportFailed": "Export failed. Try the other format.",
+    "busy": "Preparing image…", "loading": "Rendering diagram…", "error": "Cannot render diagram. Showing source.",
+    "size": "Diagram too large. Split it into smaller blocks.", "timeout": "Rendering timed out. Simplify the diagram.",
+    "engine": "Renderer unavailable. Check client compatibility.", "unsafe": "Remove external resources or embedded configuration and retry.",
+    "in": "Zoom in", "out": "Zoom out", "fit": "Fit to window", "close": "Close preview", "pan": "Drag or use arrow keys to pan, scroll to zoom, Esc to close"
+  }
+}

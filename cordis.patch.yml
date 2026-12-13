@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-mermaid-inline
+      name: dsh-mermaid-inline
+      config: {}

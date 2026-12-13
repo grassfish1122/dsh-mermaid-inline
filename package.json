@@ -1,0 +1,36 @@
+{
+  "name": "dsh-mermaid-inline",
+  "version": "1.0.0",
+  "description": "Offline Mermaid diagrams for DeepSeek Harness chat",
+  "type": "module",
+  "author": "grassfish1122",
+  "license": "MIT",
+  "keywords": ["dsh-plugin", "deepseek-harness", "mermaid", "markdown"],
+  "repository": { "type": "git", "url": "git+https://github.com/grassfish1122/dsh-mermaid-inline.git" },
+  "homepage": "https://github.com/grassfish1122/dsh-mermaid-inline#readme",
+  "engines": { "dsh": "^0.3.0-rc.1" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./dist/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "dist", "cordis.patch.yml", "locale/*.json", "icon.svg", "assets/preview.png"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/render.test.js",
+    "check": "npm run build && node --check index.js && node --check dist/client.js && npm test"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "mermaid": "12.4.1"
+  }
+}

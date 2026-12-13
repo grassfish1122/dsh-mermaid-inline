@@ -1,0 +1,8 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Mermaid renderer tests</title>
+<pre id="report">Running…</pre>
+<script src="../node_modules/.cache/mermaid-browser.js"></script>
+<script>
+  suite.check().then(data => document.querySelector('#report').textContent = JSON.stringify(data, null, 2))
+</script>
