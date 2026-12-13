@@ -5,6 +5,10 @@
   "type": "module",
   "author": "grassfish1122",
   "license": "MIT",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
   "keywords": ["dsh-plugin", "deepseek-harness", "mermaid", "markdown"],
   "repository": { "type": "git", "url": "git+https://github.com/grassfish1122/dsh-mermaid-inline.git" },
   "homepage": "https://github.com/grassfish1122/dsh-mermaid-inline#readme",
